@@ -4,5 +4,5 @@ This is the wiki-page of the Machine Learning working group of the [COVID19 Virt
 
 We are organized in [Slack](https://virtualbiohac-xt62674.slack.com/archives/C010SRCHLNA), please join there for discussions.
 
-See [Tasks](https://github.com/virtual-biohackathons/covid-19-bh20/master/wiki/Tasks) for more details.
+See [Tasks](https://github.com/covid19-bh-machine-learning/master/wiki/Tasks) for more details.
 
