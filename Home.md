@@ -1,4 +1,4 @@
-# Biostats working group
+# Machine Learning working group
 
 This is the wiki-page of the Machine Learning working group of the [COVID19 Virtual Biohackathon](https://github.com/virtual-biohackathons/covid-19-bh20/wiki/MachineLearning).
 
