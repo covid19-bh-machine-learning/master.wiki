@@ -14,6 +14,11 @@ Only specific parts of viruses or other intruders are presented on the cells' su
 
 Results shall be collected in [Task 3: The Results](https://github.com/covid19-bh-machine-learning/master/wiki/Task-3)
 
+Web tools that can be used as part of feature extraction:
+[T cell Epitope Prediction Tools](http://tools.iedb.org/main/tcell/)
+[B cell Epitope Prediction Tools](http://tools.iedb.org/main/bcell/)
+
+We need to aggregate data for coronaviridae antigenic protein sequences i.e. spike, nucleocapsid etc.
 ## Task 4: Blabla
 
 Details
