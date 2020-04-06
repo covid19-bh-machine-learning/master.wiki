@@ -8,9 +8,11 @@ Results shall be collected in [Task 1: The Results](https://github.com/covid19-b
 
 Details
 
-## Task 3: Blabla
+## Task 3: MHC binding predictions
 
 Details
+
+Results shall be collected in [Task 3: The Results](https://github.com/covid19-bh-machine-learning/master/wiki/Task-3)
 
 ## Task 4: Blabla
 
