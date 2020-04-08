@@ -2,6 +2,7 @@ Unfortunately, only a few state of the art MHC class I and II binding prediction
 
 Our candidates are:
 1. [MHCFlurry](https://github.com/openvax/mhcflurry) for class I prediction
+## [The starter code for MHC Class 1 prediction using MHCFlurry library](https://colab.research.google.com/drive/1BVqyFaDH3k0ZDH1YkYJL2dKu8VkmbGWd)
 2. [MHCNuggets](https://github.com/KarchinLab/mhcnuggets) for class I **and** class II
 
 However, since both tools aren't that easily integrated into other workflows, they were integrated into [Fred2](https://github.com/FRED-2/Fred2) and are part of the EpitopePrediction classes. Big drawback: Fred2 requires python2, since it's not really maintained anymore. Hence, if we want to stick to Python 3 and we should, then we have to reimplement the interfacing ourselves. Not difficult, but wastes a little bit of time.
